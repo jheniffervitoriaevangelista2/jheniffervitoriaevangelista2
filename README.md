@@ -1,25 +1,58 @@
-# Oii, Eu sou a Jheniffer Vitória, sejam bem-vindos ao meu perfil!! 👋
 
-<table>
-  <tr>
-    <td>
-      <img height="180em" src="https://github-readme-stats.vercel.app/api?jheniffervitoriaevangelista2&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    </td>
-    <td>
-      <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight"/>
-    </td>
-  </tr>
+<div align="center">
+# Oii, Eu sou a Jheniffer Vitória, sejam bem-vindos!! 👋
+</div>
+
+---
+
+<h2 align="center">📊 GitHub Dashboard</h2>
+
+<table align="center">
+<tr>
+<td>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&show=stars,commits,prs,issues,contribs"/>
+</td>
+<td>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+</td>
+</tr>
 </table>
 
-### Tecnologias que eu uso
+---
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html5,css3,js,python" />
-</p>
+<h2 align="center">💻 Tecnologias</h2>
 
-### Redes sociais
+<div align="center">
 
-<div>
-  <a href="mailto:jheniffervitoriaevangelista@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="www.linkedin.com/in/jheniffervvevangelista" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" />
+
 </div>
+
+---
+
+<h2 align="center">🌐 Redes sociais</h2>
+
+<div align="center">
+
+<a href="mailto:jheniffervitoriaevangelista@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-181825?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/jheniffervvevangelista/">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<h2 align="center">🚀 Projetos em destaque</h2>
+
+<div align="center">
+
+<a href="https://github.com/SEU-USUARIO">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=NOME-DO-REPOSITORIO&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
