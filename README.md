@@ -1,22 +1,57 @@
 
 <div align="center">
-# Oii, Eu sou a Jheniffer Vitória, sejam bem-vindos!! 👋
+
+# Oii, eu sou a Jheniffer Vitória! 👋
+
 </div>
 
 ---
 
-<h2 align="center">📊 GitHub Dashboard</h2>
+<h2 align="center">📊 Meu GitHub</h2>
 
 <table align="center">
 <tr>
-<td>
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&show=stars,commits,prs,issues,contribs"/>
+<td align="center" width="50%">
+
+<h3>⭐ ESTRELAS</h3>
+
+<h2>Consulte meu perfil</h2>
+
 </td>
-<td>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+<td align="center" width="50%">
+
+<h3>📁 REPOSITÓRIOS</h3>
+
+<h2>Meus projetos</h2>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<h3>💻 LINGUAGENS</h3>
+
+HTML • CSS • JavaScript • Python
+
+</td>
+<td align="center">
+
+<h3>🔧 COMMITS</h3>
+
+Histórico de contribuições
+
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<a href="https://github.com/jheniffervitoriaevangelista2">
+**VISITAR MEU GITHUB**
+</a>
+
+</div>
 
 ---
 
@@ -35,23 +70,11 @@
 <div align="center">
 
 <a href="mailto:jheniffervitoriaevangelista@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-181825?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/GMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/jheniffervvevangelista/">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<h2 align="center">🚀 Projetos em destaque</h2>
-
-<div align="center">
-
-<a href="https://github.com/SEU-USUARIO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=NOME-DO-REPOSITORIO&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
