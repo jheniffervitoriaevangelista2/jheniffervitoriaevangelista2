@@ -1,33 +1,5 @@
-
-<div align="center">
-
 # Oii, eu sou a Jheniffer Vitória! 👋
 
-</div>
-
----
-
-<h2 align="center">📊 Meu GitHub</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-<h3>⭐ ESTRELAS</h3>
-
-<h2>Consulte meu perfil</h2>
-
-</td>
-<td align="center" width="50%">
-
-<h3>📁 REPOSITÓRIOS</h3>
-
-<h2>Meus projetos</h2>
-
-</td>
-</tr>
-
-<tr>
 <td align="center">
 
 <h3>💻 LINGUAGENS</h3>
@@ -55,7 +27,7 @@ Histórico de contribuições
 
 ---
 
-<h2 align="center">💻 Tecnologias</h2>
+<h2 align="center">Tecnologias</h2>
 
 <div align="center">
 
@@ -65,7 +37,7 @@ Histórico de contribuições
 
 ---
 
-<h2 align="center">🌐 Redes sociais</h2>
+<h2 align="center">Redes sociais</h2>
 
 <div align="center">
 
